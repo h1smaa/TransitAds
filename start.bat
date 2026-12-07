@@ -10,6 +10,19 @@ if not exist vendor\autoload.php (
 if not exist .env copy .env.example .env >nul
 findstr /b /x "APP_KEY=" .env >nul && (php artisan key:generate || exit /b 1)
 if not exist database\database.sqlite type nul > database\database.sqlite
+if /i "%~1"=="tunnel" (
+    set "APP_DEBUG=false"
+    set "TRUSTED_PROXIES=127.0.0.1"
+    set "SESSION_COOKIE=__Host-transitads_tunnel"
+    set "SESSION_SECURE_COOKIE=true"
+    set "SESSION_HTTP_ONLY=true"
+    set "SESSION_SAME_SITE=lax"
+    set "SESSION_DOMAIN=null"
+    set "SESSION_PATH=/"
+    set "SESSION_ENCRYPT=true"
+    set "DEMO_SEED=false"
+    php artisan config:clear || exit /b 1
+)
 php artisan migrate --force || exit /b 1
 echo TransitAds: http://127.0.0.1:8000/
 cd public
