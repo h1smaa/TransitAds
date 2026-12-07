@@ -1,0 +1,10 @@
+@extends('layout')
+@section('public', '1')
+@section('title', 'Реклама в движении')
+@section('content')
+<main class="landing">
+<section class="hero"><div class="hero-copy"><p class="hero-label"><span class="dot"></span> Цифровая реклама в транспорте</p><h1>Ваш бренд<br>на маршруте</h1><p>Управляйте рекламой на экранах в такси и междугородних автобусах из единого кабинета.</p><div class="actions"><a class="button primary" href="{{ route(auth()->check() ? 'dashboard' : 'register') }}">Открыть кабинет <span aria-hidden="true">↗</span></a><a class="button hero-secondary" href="#how">Как это работает</a></div></div><div class="hero-image"><img src="{{ asset('network.svg') }}" alt="Схема рекламной сети, которая соединяет сервер с экранами в автобусе и такси"></div></section>
+<section class="landing-section" id="how"><h2>От кампании до показа</h2><div class="steps"><article><span>01</span><x-icon name="campaigns"/><h3>Создайте кампанию</h3><p>Загрузите материал, выберите транспорт, экраны и время размещения.</p></article><article><span>02</span><x-icon name="screens"/><h3>Доставьте материал</h3><p>Экран обращается к серверу и получает очередь на текущее время.</p></article><article><span>03</span><x-icon name="analytics"/><h3>Проверьте показы</h3><p>Виртуальный экран подтверждает показ. Данные появляются в аналитике.</p></article></div></section>
+<section class="landing-section audience"><article><h2>Рекламодателям</h2><p>Запускайте кампании на конкретных маршрутах, управляйте расписанием и выгружайте статистику по периодам.</p></article><article><h2>Транспортным компаниям</h2><p>Ведите учёт парка и экранов, проверяйте подключения и выявляйте сбои из одного кабинета.</p></article></section>
+</main><footer class="site-footer">TransitAds <span>Учебный проект по ИТ-инфраструктуре</span></footer>
+@endsection

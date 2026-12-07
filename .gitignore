@@ -1,0 +1,21 @@
+/.env
+/.env.*
+!/.env.example
+/.composer/
+/.laravel/
+/vendor/
+/node_modules/
+/public/storage
+/database/*.sqlite*
+/.phpunit.cache/
+/.phpunit.result.cache
+/.idea/
+/.vscode/
+*.log
+# Local data
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+/storage/*.key
+/auth.json

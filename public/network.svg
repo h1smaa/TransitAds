@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#41454c" stroke-width="1"/></pattern></defs>
+<rect x="20" y="16" width="558" height="384" rx="17" fill="#2b3038" stroke="#4d535d"/><rect x="20" y="16" width="558" height="384" rx="17" fill="url(#grid)"/>
+<path d="M300 132v94H136v44m164-44h160v44" fill="none" stroke="#ff8a51" stroke-width="3" stroke-dasharray="6 7"/>
+<g fill="#ff8a51"><circle cx="136" cy="270" r="5"/><circle cx="460" cy="270" r="5"/><circle cx="300" cy="226" r="6"/></g>
+<g fill="#252a32" stroke="#727b87"><rect x="217" y="63" width="166" height="83" rx="11"/><rect x="39" y="282" width="209" height="88" rx="11"/><rect x="355" y="282" width="205" height="88" rx="11"/></g>
+<g font-family="Segoe UI, sans-serif" fill="#fbfaf7"><text x="239" y="98" font-size="18" font-weight="700">Сервер</text><text x="239" y="122" font-size="14" fill="#b6bfcc">TransitAds</text><text x="68" y="334" font-size="19">Такси</text><text x="380" y="334" font-size="19">Автобусы</text></g>
+<g fill="none" stroke="#ff8a51" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M327 85h32v12h-32zM327 106h32v12h-32zM333 91h1m-1 21h1"/><path d="M159 329l6-13h26l7 13v14h-39zM159 329h39m-33 8h4m19 0h4"/><path d="M479 309h47a7 7 0 0 1 7 7v25h-54zm0 9h54m-41 0v13m13-13v13m13-13v13m-33 0h42"/></g><g fill="#ff8a51"><circle cx="167" cy="344" r="4"/><circle cx="191" cy="344" r="4"/><circle cx="488" cy="344" r="5"/><circle cx="523" cy="344" r="5"/></g>
+</svg>

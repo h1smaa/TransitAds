@@ -1,0 +1,1 @@
+<span class="status {{ $status }}"><i></i>{{ __('transit.'.$status) }}</span>

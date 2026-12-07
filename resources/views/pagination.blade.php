@@ -1,0 +1,1 @@
+@if($items->hasPages())<nav class="pagination" aria-label="Страницы">@if($items->previousPageUrl())<a href="{{ $items->previousPageUrl() }}">Назад</a>@endif<span>{{ $items->currentPage() }} / {{ $items->lastPage() }}</span>@if($items->nextPageUrl())<a href="{{ $items->nextPageUrl() }}">Далее</a>@endif</nav>@endif
